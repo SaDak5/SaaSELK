@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+data/input/*
+data/samples/*
+!data/**/.gitkeep
+
+.vscode/
+.idea/
+Thumbs.db

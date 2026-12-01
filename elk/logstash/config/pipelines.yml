@@ -1,0 +1,14 @@
+- pipeline.id: csv
+  path.config: "/usr/share/logstash/pipeline/csv.conf"
+  pipeline.workers: 1
+  pipeline.ecs_compatibility: disabled
+
+- pipeline.id: json
+  path.config: "/usr/share/logstash/pipeline/json.conf"
+  pipeline.workers: 1
+  pipeline.ecs_compatibility: disabled
+
+- pipeline.id: txt
+  path.config: "/usr/share/logstash/pipeline/txt.conf"
+  pipeline.workers: 1
+  pipeline.ecs_compatibility: disabled

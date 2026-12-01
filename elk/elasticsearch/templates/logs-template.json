@@ -1,0 +1,39 @@
+{
+  "index_patterns": ["logs-*"],
+  "priority": 500,
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0
+    },
+    "mappings": {
+      "properties": {
+        "@timestamp": { "type": "date" },
+        "tenant_id": { "type": "keyword" },
+        "log_type": { "type": "keyword" },
+        "level": { "type": "keyword" },
+        "service": { "type": "keyword" },
+        "hostname": { "type": "keyword" },
+        "message": {
+          "type": "text",
+          "fields": { "keyword": { "type": "keyword", "ignore_above": 256 } }
+        },
+        "client_ip": { "type": "ip" },
+        "user_id": { "type": "keyword" },
+        "http_method": { "type": "keyword" },
+        "endpoint": { "type": "keyword" },
+        "status_code": { "type": "integer" },
+        "response_time_ms": { "type": "float" },
+        "sql_query": { "type": "text" },
+        "query_time_ms": { "type": "float" },
+        "cpu_percent": { "type": "float" },
+        "memory_mb": { "type": "float" },
+        "feature": { "type": "keyword" },
+        "action": { "type": "keyword" },
+        "source_file": { "type": "keyword" },
+        "ingest_pipeline": { "type": "keyword" },
+        "tags": { "type": "keyword" }
+      }
+    }
+  }
+}
